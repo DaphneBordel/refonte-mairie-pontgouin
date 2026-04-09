@@ -78,7 +78,7 @@ export default function Home() {
   return (
     <div>
       {/* HERO */}
-      <section className="relative z-0 h-[500px] text-white">
+      <section className="relative z-0 h-125 text-white">
         <Image alt="Image de Pontgouin" src={photo} className="absolute inset-0 w-full h-full object-cover" />
         <div className="absolute inset-0 bg-black/40" />
         <div className="relative max-w-6xl mx-auto px-6 h-full flex flex-col justify-center">
